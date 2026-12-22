@@ -32,45 +32,45 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-21 by National Bank of Serbia — 35 rates. Updated 2026-12-21.</summary>
+<summary>Table as text: published 2026-12-22 by National Bank of Serbia — 35 rates. Updated 2026-12-22.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | RSD | middle | 30.018 |
-| ATS | RSD | middle | 8.56 |
-| AUD | RSD | middle | 71.3388 |
-| BAM | RSD | middle | 60.2238 |
-| BEF | RSD | middle | 2.919876 |
-| BYN | RSD | middle | 36.1334 |
-| CAD | RSD | middle | 76.5053 |
-| CHF | RSD | middle | 127.0768 |
-| CNY | RSD | middle | 16.4402 |
-| CZK | RSD | middle | 4.8094 |
-| DEM | RSD | middle | 60.2238 |
-| DKK | RSD | middle | 15.7535 |
-| ESP | RSD | middle | 0.707917 |
-| EUR | RSD | middle | 117.7875 |
-| FIM | RSD | middle | 19.8104 |
-| FRF | RSD | middle | 17.9566 |
-| GBP | RSD | middle | 140.8268 |
-| GRD | RSD | middle | 0.345671 |
-| HUF | RSD | middle | 0.321789 |
-| IEP | RSD | middle | 149.5593 |
-| INR | RSD | middle | 1.1938 |
-| ITL | RSD | middle | 0.060832 |
-| JPY | RSD | middle | 0.681049 |
-| KWD | RSD | middle | 355.3167 |
-| LUF | RSD | middle | 2.919876 |
-| MKD | RSD | middle | 1.9265 |
-| NOK | RSD | middle | 11.0554 |
-| PLN | RSD | middle | 26.5832 |
-| PTE | RSD | middle | 0.587522 |
-| RON | RSD | middle | 22.0502 |
-| RUB | RSD | middle | 1.3215 |
-| SEK | RSD | middle | 10.4703 |
-| TRY | RSD | middle | 2.143 |
-| USD | RSD | middle | 110.2363 |
-| XDR | RSD | middle | 146.525 |
+| AED | RSD | middle | 30.0113 |
+| ATS | RSD | middle | 8.5602 |
+| AUD | RSD | middle | 71.4406 |
+| BAM | RSD | middle | 60.2257 |
+| BEF | RSD | middle | 2.919968 |
+| BYN | RSD | middle | 36.3924 |
+| CAD | RSD | middle | 76.7319 |
+| CHF | RSD | middle | 127.2455 |
+| CNY | RSD | middle | 16.4345 |
+| CZK | RSD | middle | 4.8157 |
+| DEM | RSD | middle | 60.2257 |
+| DKK | RSD | middle | 15.7587 |
+| ESP | RSD | middle | 0.707939 |
+| EUR | RSD | middle | 117.7912 |
+| FIM | RSD | middle | 19.8111 |
+| FRF | RSD | middle | 17.9572 |
+| GBP | RSD | middle | 140.6462 |
+| GRD | RSD | middle | 0.345682 |
+| HUF | RSD | middle | 0.322415 |
+| IEP | RSD | middle | 149.564 |
+| INR | RSD | middle | 1.1911 |
+| ITL | RSD | middle | 0.060834 |
+| JPY | RSD | middle | 0.682215 |
+| KWD | RSD | middle | 355.4351 |
+| LUF | RSD | middle | 2.919968 |
+| MKD | RSD | middle | 1.9057 |
+| NOK | RSD | middle | 11.06 |
+| PLN | RSD | middle | 26.6345 |
+| PTE | RSD | middle | 0.58754 |
+| RON | RSD | middle | 22.0088 |
+| RUB | RSD | middle | 1.3346 |
+| SEK | RSD | middle | 10.4869 |
+| TRY | RSD | middle | 2.1417 |
+| USD | RSD | middle | 110.2191 |
+| XDR | RSD | middle | 146.4669 |
 
 </details>
 
